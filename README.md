@@ -4,13 +4,13 @@ The best view comes after the hardest climb.
 
 [Current Learning](https://www.udemy.com/course/master-microservices-with-spring-docker-kubernetes/)
 
-🚀 **Active Learner | Software Engineer @Volvo Group | Freelancer**
+🚀 **Active Learner | Engineer @Volvo Group**
 
 📍 *Udupi, Karnataka, India*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/shivaraj-kulal)
 [![Email](https://img.shields.io/badge/Email-shivarajkulalsn884%40gmail.com-red?logo=gmail)](mailto:shivarajkulalsn884@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-View-brightgreen?logo=googledrive)](https://drive.google.com/file/d/1S8lfH7c5m8vR8sz_UBGcabESuRoRhXsq/view?usp=sharing)
+[![Resume](https://img.shields.io/badge/Resume-View-brightgreen?logo=googledrive)](https://drive.google.com/file/d/1i59_RUfxS03YjGQI9wH-Kfcs3kVouiCq/view?usp=sharing)
 
 ---
 
@@ -52,8 +52,7 @@ The best view comes after the hardest climb.
 ## 🎯 Learning & Hands-On Projects
 - [NodeJS Tutorials](https://github.com/shivarajkulal/NodeJS_Tutorial)
 - [ReactJS Tutorials](https://github.com/shivarajkulal/ReactJS_Tutorial)
-- [Springboot Tutorial](https://github.com/shivarajkulal/Microservices_Tutorial)
-
+- [Springboot Tutorial](https://github.com/shivarajkulal/Microservices_Tutorial
 ---
 
 ## 📫 Connect with Me
